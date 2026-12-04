@@ -17,13 +17,25 @@ namespace Задача_2
         static void Main(string[] args)
         {
             string str1 = Console.ReadLine();
-            string str2 = "";
-            foreach (char a in str1)
+            string str2 = "", str3="";
+            //убираем из начальной строки все пробелы
+            string[] arrStr = str1.Split();
+            foreach (string ar in arrStr)
+            {
+                str3 = str3+ar;
+            }
+            //пишем начальную строку без пробелов
+            Console.WriteLine(str3);
+            Console.ReadKey();
+            //отзеркаливаем начальную строку
+            foreach (char a in str3)
             {
                 str2 = a + str2;
             }
+            //выводим зеркальную начальную строку
             Console.WriteLine(str2);
-            if (str2 ==str1)
+            Console.ReadKey();
+            if (str2 == str3)
             {
                 Console.WriteLine("Введенная строка является палиндромом");
             }
