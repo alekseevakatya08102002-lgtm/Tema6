@@ -17,10 +17,9 @@ namespace Задача_3
             string str = "";
             foreach (char a in S)
             {
-                if (a == '{' || a == '}')
-                    continue;
-                str=str + a;
+                
             }
+            S = str;
             Console.WriteLine(str);
             Console.ReadKey();
         }
