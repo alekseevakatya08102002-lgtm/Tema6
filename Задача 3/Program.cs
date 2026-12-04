@@ -17,19 +17,16 @@ namespace Задача_3
             string str = S;
             int a = 0, b=0;
             bool c=false;
-            do
+            bool startS = S.Contains('{');
+            bool endS = S.Contains('}');
+            if (startS==true && endS==true)
             {
-                a = str.IndexOf('{');
-                b = str.IndexOf('}');
-                str=S.Substring(a,b-a+1);
-                c = str.Contains('{');
-                if (c==true)
-                {
-                    
-                }
-            } while (a > -1 && b > -1);
-            Console.WriteLine(a);
-            Console.WriteLine(str);
+                
+            }
+            else
+            {
+                Console.WriteLine("В предложении нет фрагментов в фигурных скобках");
+            }
             Console.ReadKey();
         }
     }
