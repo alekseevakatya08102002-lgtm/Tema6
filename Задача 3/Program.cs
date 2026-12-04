@@ -14,19 +14,43 @@ namespace Задача_3
         static void Main(string[] args)
         {
             string S=Console.ReadLine();
-            string str = S;
+            string str = "", zam="";
             int a = 0, b=0;
             bool c=false;
-            bool startS = S.Contains('{');
-            bool endS = S.Contains('}');
-            if (startS==true && endS==true)
+            bool startSs = S.Contains('{');
+            bool endSs = S.Contains('}');
+            do
             {
-                
-            }
-            else
-            {
-                Console.WriteLine("В предложении нет фрагментов в фигурных скобках");
-            }
+                a = S.IndexOf('{');
+                b = S.IndexOf('}');
+                str = S.Substring(a, b - a + 1);
+                Console.WriteLine(str);
+                Console.ReadKey();
+                c = str.Contains('{');
+                while (c == true)
+                {
+                    zam = str.Remove(0, 1);
+                    str = zam;
+                    Console.WriteLine(str);
+                    Console.ReadKey();
+                    a = str.IndexOf('{');
+                    b = str.IndexOf('}');
+                    zam = str.Substring(a, b - a + 1);
+                    str = zam;
+                    Console.WriteLine(str);
+                    Console.ReadKey();
+                    c = str.Contains('{');
+                }
+                zam = S.Replace(str, "");
+                Console.WriteLine(zam);
+                Console.ReadKey();
+                S = zam;
+                Console.WriteLine(S);
+                Console.ReadKey();
+                startSs = S.Contains('{');
+                endSs = S.Contains('}');
+            } while (startSs == true && endSs == true);
+            Console.WriteLine();
             Console.ReadKey();
         }
     }
