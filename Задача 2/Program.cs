@@ -27,6 +27,10 @@ namespace Задача_2
             //пишем начальную строку без пробелов
             Console.WriteLine(str3);
             Console.ReadKey();
+            //переводим все символы в нижний регистр
+            str3 = str3.ToLower();
+            Console.WriteLine(str3);
+            Console.ReadKey();
             //отзеркаливаем начальную строку
             foreach (char a in str3)
             {
