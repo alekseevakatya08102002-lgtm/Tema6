@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="Задача 1/Задача 1.csproj" />
-  <Project Path="Задача 2/Задача 2.csproj" />
-  <Project Path="Задача 3/Задача 3.csproj" />
+  <Project Path="Задача 1/Задача 1.csproj" Id="d0f422ac-01a3-40d5-adbb-92dab7b3a6e7" />
+  <Project Path="Задача 2/Задача 2.csproj" Id="867de2e7-4a31-4e53-814e-48bc45d580cb" />
+  <Project Path="Задача 3/Задача 3.csproj" Id="678137e3-0758-495d-8730-bd51a2625cac" />
 </Solution>
