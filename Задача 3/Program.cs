@@ -13,7 +13,9 @@ namespace Задача_3
     {
         static void Main(string[] args)
         {
-            string S=Console.ReadLine();
+            string S= "В лесу {родилась {елочка} в лесу } она росла";
+            Console.WriteLine(S);
+            Console.ReadKey();
             string str = "", zam="";
             int a = 0, b=0;
             bool c=false;
