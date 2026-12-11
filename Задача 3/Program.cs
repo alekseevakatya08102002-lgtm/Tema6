@@ -42,6 +42,9 @@ namespace Задача_3
                     Console.WriteLine(str);
                     Console.ReadKey();
                     //закончила тут
+                    zam=str.Remove(0, 1);
+                    Console.WriteLine(zam);
+                    Console.ReadKey();
                     c = str.Contains('{');
                 }
                 zam = S.Replace(str, "");
